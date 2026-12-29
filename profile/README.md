@@ -37,7 +37,7 @@
 - [个人信息保护合规审计，到底审什么？](https://prolaw.top/blog/pipl-compliance-audit-scope/) —— 拆解审计对象、数据资产台账与制度执行。
 - [从法务视角看“最小必要”：产品经理到底该怎么落地？](https://prolaw.top/blog/data-minimization-product-practice/) —— 把原则要求转化为权限与信息采集的具体做法。
 
-**[查看全部 16 篇实务文章 →](https://prolaw.top/blog/)**
+**[进入文章库，查看全部实务文章 →](https://prolaw.top/blog/)**
 
 ## 正在整理的工具与方法
 
